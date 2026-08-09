@@ -22,6 +22,16 @@ Java, Maven, TestNG, and Cucumber.
 - Internet connection
 
 ## Run TestNG Tests
-
-```bash
-mvn test
+Test Scenarios
+Login
+Logout
+Signup
+Product search
+Product details
+Cart
+Checkout
+Payment
+Contact Us
+Test Cases page
+##DemoVideo
+https://drive.google.com/file/d/1_0H7VPa4EdHkRxTE0MCixAszv4pMmS0O/view?usp=sharing
